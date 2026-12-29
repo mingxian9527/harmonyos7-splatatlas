@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "3DGS 端侧重建沙盘：HarmonyOS 7 高斯点云重建进度界面示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "3DGS 端侧重建设备 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "3DGS 端侧重建设备",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
